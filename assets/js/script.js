@@ -59,10 +59,10 @@
       down = false;
       cancelAnimationFrame(raf); raf = 0;
       const c = slider.getBoundingClientRect(), mid = c.left + c.width / 2;
-      let best = 0;
+      let best = Infinity;
       for (const s of slides) {
         const r = s.getBoundingClientRect(), d = r.left + r.width / 2 - mid;
-        if (Math.abs(d) < Math.abs(best) || best === 0) best = d;
+        if (Math.abs(d) < Math.abs(best)) best = d;
       }
       slider.scrollBy({ left: best, behavior });
       timer = setTimeout(() => { if (!down) slider.style.scrollSnapType = ''; }, reduce ? 0 : 500);

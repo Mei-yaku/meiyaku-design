@@ -1,0 +1,12 @@
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Tooling
+node_modules/
+.vercel/
+.env
+.env.*
+*.log
