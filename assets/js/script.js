@@ -26,7 +26,7 @@
 
   // Nav highlight: the link whose section crosses a line 40% down the screen lights up.
   // At the very bottom of the page the last link ("Get in touch") wins.
-  const navLinks = [...document.querySelectorAll('.nav-links a[href^="#"]')];
+  const navLinks = [...document.querySelectorAll('.nav-links a[href^="#"]:not([href="#"])')];
   const spyTargets = navLinks.map(a => {
     const el = document.querySelector(a.getAttribute('href'));
     // The footer can be pinned in place, so judge "contact" by its wrapper, which scrolls normally
