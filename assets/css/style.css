@@ -1553,6 +1553,44 @@ details>summary::-webkit-details-marker{
   mask-image:radial-gradient(ellipse 70% 65% at 50% 50%,#000 25%,transparent 100%)
 }
 
+/* Hero: metallic grid lines. The silver gradient is cut into 1px lines by a mask, then the whole layer fades out toward the edges. */
+
+.hero-grid{
+  position:absolute;
+  inset:0;
+  pointer-events:none;
+  -webkit-mask-image:radial-gradient(ellipse 50% 36% at 50% 50%,rgba(0,0,0,.14) 0%,rgba(0,0,0,.14) 40%,#000 100%),radial-gradient(ellipse 78% 58% at 50% 48%,#000 25%,transparent 88%);
+  mask-image:radial-gradient(ellipse 50% 36% at 50% 50%,rgba(0,0,0,.14) 0%,rgba(0,0,0,.14) 40%,#000 100%),radial-gradient(ellipse 78% 58% at 50% 48%,#000 25%,transparent 88%);
+  -webkit-mask-composite:source-in;
+  mask-composite:intersect
+}
+
+.hero-grid::before{
+  content:"";
+  position:absolute;
+  inset:0;
+  opacity:.55;
+  background:linear-gradient(115deg,rgba(110,115,125,.7) 0%,rgba(236,240,247,1) 20%,rgba(120,125,135,.6) 38%,rgba(214,219,228,1) 56%,rgba(100,105,115,.55) 76%,rgba(236,240,247,.95) 100%);
+  -webkit-mask-image:linear-gradient(#000 1px,transparent 1px),linear-gradient(90deg,#000 1px,transparent 1px);
+  mask-image:linear-gradient(#000 1px,transparent 1px),linear-gradient(90deg,#000 1px,transparent 1px);
+  -webkit-mask-size:64px 64px;
+  mask-size:64px 64px;
+  -webkit-mask-position:center;
+  mask-position:center
+}
+
+@media(max-width:639px){
+  .hero-grid{
+    -webkit-mask-image:radial-gradient(ellipse 80% 34% at 50% 50%,rgba(0,0,0,.14) 0%,rgba(0,0,0,.14) 45%,#000 100%),radial-gradient(ellipse 90% 56% at 50% 48%,#000 25%,transparent 88%);
+    mask-image:radial-gradient(ellipse 80% 34% at 50% 50%,rgba(0,0,0,.14) 0%,rgba(0,0,0,.14) 45%,#000 100%),radial-gradient(ellipse 90% 56% at 50% 48%,#000 25%,transparent 88%)
+  }
+
+  .hero-grid::before{
+    -webkit-mask-size:48px 48px;
+    mask-size:48px 48px
+  }
+}
+
 .faq-a{
   display:grid;
   grid-template-rows:0fr;
