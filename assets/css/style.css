@@ -2170,7 +2170,7 @@ a,button,summary,[role=button]{
 
 /* Noise on every surface: buttons, chips, nav, tags, controls, project images */
 
-.bg-accent,.bg-white,.bg-dark\/95,.px-tag,.carousel-controls button,.faq-item,.site-footer{
+.bg-accent,.bg-white,.bg-dark\/95,.px-tag,.carousel-controls button,.site-footer{
   background-image:var(--grain);
   background-size:220px;
   background-blend-mode:overlay
@@ -2191,3 +2191,20 @@ a,button,summary,[role=button]{
   border-radius:inherit
 }
 
+
+/* FAQ: open question lights up in the accent colour */
+
+.faq-q[aria-expanded=true],.faq-q[aria-expanded=true] .faq-icon{
+  color:#ff8f00
+}
+
+.faq-q:hover .faq-icon{
+  color:#ff8f00
+}
+
+.faq-a p{
+  padding-left:14px;
+  margin-bottom:20px;
+  padding-bottom:0;
+  border-left:4px solid #ff8f00
+}
