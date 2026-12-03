@@ -1391,6 +1391,18 @@ html{
   }
 }
 
+/* Nav: the link for the section you are in lights up */
+
+.nav-links a.is-current{
+  color:rgb(255,143,0);
+  background:rgba(255,143,0,.14)
+}
+
+.nav-links a:last-child.is-current{
+  color:#fff;
+  background:rgb(255,143,0)
+}
+
 details>summary::-webkit-details-marker{
   display:none
 }
@@ -1416,18 +1428,45 @@ details>summary::-webkit-details-marker{
   contain-intrinsic-size:auto 520px
 }
 
+/* Carousel: the active slide sits in the middle with its neighbours peeking in, dimmed and set slightly back, on both sides */
+
+.carousel-article{
+  --slide-w:min(85vw,1000px)
+}
+
 .slider-container{
-  padding-inline:calc((100% - min(85vw,1000px))/2);
+  padding-inline:calc((100% - var(--slide-w))/2);
+  gap:16px;
   -moz-user-select:none;
        user-select:none;
   -webkit-user-select:none;
   overscroll-behavior-x:contain
 }
 
+.slider-container>.slide{
+  width:var(--slide-w);
+  max-width:none
+}
+
+.carousel-controls{
+  width:var(--slide-w);
+  max-width:none
+}
+
 .slide{
-  opacity:.3;
-  transform:scale(.95);
+  opacity:.4;
+  transform:scale(.92);
   transition:opacity .5s ease-out,transform .5s ease-out
+}
+
+/* Shrink toward the edge facing the active slide so the peek stays visible */
+
+.slide:has(~ .is-active){
+  transform-origin:right center
+}
+
+.is-active ~ .slide{
+  transform-origin:left center
 }
 
 .slide.is-active{
@@ -1435,14 +1474,29 @@ details>summary::-webkit-details-marker{
   transform:none
 }
 
-/* Footer parallax: --p (0..1) is set by JS; every layer is transform/opacity only. Without JS, --p falls back to 1 (final layout). */
+@media(max-width:639px){
+  .carousel-article{
+    --slide-w:88vw
+  }
 
-.site-footer{
-  transform:translate3d(0,calc((var(--p,1) - 1) * var(--r,0px)),0)
+  .slider-container{
+    gap:8px
+  }
 }
 
-.site-footer.live{
-  will-change:transform
+/* Footer. The curtain pin is pure CSS: a fixed footer clipped to its wrapper, so it cannot lag behind scrolling.
+   JS adds .curtain only when the footer fits on one screen (otherwise it scrolls normally).
+   --p (0..1, set by JS) drives the soft fade/slide of the inner layers; all layers slide the same distance so they never collide. */
+
+.footer-wrap.curtain{
+  clip-path:inset(0)
+}
+
+.footer-wrap.curtain .site-footer{
+  position:fixed;
+  left:0;
+  right:0;
+  bottom:0
 }
 
 .fx{
@@ -1450,20 +1504,66 @@ details>summary::-webkit-details-marker{
   opacity:calc(.1 + var(--p,1) * .9)
 }
 
+.fx-w{
+  transform:translate3d(0,calc((1 - var(--p,1)) * 90px),0)
+}
+
+.site-footer.live .fx,.site-footer.live .fx-w{
+  will-change:transform,opacity
+}
+
+/* Marquee: the two big lines drift slowly in opposite directions. JS adds copies and sets --n (copies) and --dur. */
+
+.fx-r,.fx-l{
+  animation-duration:var(--dur,60s);
+  animation-timing-function:linear;
+  animation-iteration-count:infinite;
+  will-change:transform
+}
+
 .fx-r{
-  transform:translate3d(calc((1 - var(--p,1)) * -35vw),0,0)
+  animation-name:marquee-right
 }
 
 .fx-l{
-  transform:translate3d(calc(var(--p,1) * -35vw),0,0)
+  animation-name:marquee-left
 }
 
-.fx-w{
-  transform:translate3d(0,calc((1 - var(--p,1)) * 45%),0)
+.site-footer:not(.live) .fx-r,.site-footer:not(.live) .fx-l{
+  animation-play-state:paused
 }
 
-.site-footer.live .fx-r,.site-footer.live .fx-l,.site-footer.live .fx-w{
-  will-change:transform
+@keyframes marquee-left{
+  from{
+    transform:translate3d(0,0,0)
+  }
+
+  to{
+    transform:translate3d(calc(-100% / var(--n,3)),0,0)
+  }
+}
+
+@keyframes marquee-right{
+  from{
+    transform:translate3d(calc(-100% / var(--n,3)),0,0)
+  }
+
+  to{
+    transform:translate3d(0,0,0)
+  }
+}
+
+/* Phones: Navigate and Socials side by side, so the footer fits on one screen and the curtain pin can work */
+
+@media(max-width:767px){
+  .footer-grid{
+    grid-template-columns:repeat(2,minmax(0,1fr));
+    gap:2rem 1.5rem
+  }
+
+  .footer-grid>:first-child{
+    grid-column:1/-1
+  }
 }
 
 .glow-foot{
@@ -1670,6 +1770,10 @@ details>summary::-webkit-details-marker{
 
   .slide,.faq-a,.faq-a>div,.faq-icon{
     transition:none
+  }
+
+  .fx-r,.fx-l{
+    animation:none
   }
 }
 
