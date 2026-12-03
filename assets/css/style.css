@@ -925,34 +925,34 @@ video {
 }
 
 .border-white\/10 {
-  border-color: rgb(246 239 217 / 0.1);
+  border-color: rgb(244 240 236 / 0.1);
 }
 
 .border-white\/20 {
-  border-color: rgb(246 239 217 / 0.2);
+  border-color: rgb(244 240 236 / 0.2);
 }
 
 .bg-accent {
   --tw-bg-opacity: 1;
-  background-color: rgb(242 193 78 / var(--tw-bg-opacity, 1));
+  background-color: rgb(255 143 0 / var(--tw-bg-opacity, 1));
 }
 
 .bg-black\/60 {
-  background-color: rgb(11 18 36 / 0.78);
+  background-color: rgb(20 19 19 / 0.78);
 }
 
 .bg-dark {
   --tw-bg-opacity: 1;
-  background-color: rgb(22 33 58 / var(--tw-bg-opacity, 1));
+  background-color: rgb(43 41 41 / var(--tw-bg-opacity, 1));
 }
 
 .bg-dark\/95 {
-  background-color: rgb(22 33 58 / 0.95);
+  background-color: rgb(43 41 41 / 0.95);
 }
 
 .bg-white {
   --tw-bg-opacity: 1;
-  background-color: rgb(246 239 217 / var(--tw-bg-opacity, 1));
+  background-color: rgb(244 240 236 / var(--tw-bg-opacity, 1));
 }
 
 .bg-gradient-to-b {
@@ -960,8 +960,8 @@ video {
 }
 
 .from-white\/\[0\.16\] {
-  --tw-gradient-from: rgb(246 239 217 / 0.16) var(--tw-gradient-from-position);
-  --tw-gradient-to: rgb(246 239 217 / 0) var(--tw-gradient-to-position);
+  --tw-gradient-from: rgb(244 240 236 / 0.16) var(--tw-gradient-from-position);
+  --tw-gradient-to: rgb(244 240 236 / 0) var(--tw-gradient-to-position);
   --tw-gradient-stops: var(--tw-gradient-from), var(--tw-gradient-to);
 }
 
@@ -1228,21 +1228,21 @@ video {
 
 .text-accent {
   --tw-text-opacity: 1;
-  color: rgb(242 193 78 / var(--tw-text-opacity, 1));
+  color: rgb(255 143 0 / var(--tw-text-opacity, 1));
 }
 
 .text-accent\/80 {
-  color: rgb(242 193 78 / 0.8);
+  color: rgb(255 143 0 / 0.8);
 }
 
 .text-black {
   --tw-text-opacity: 1;
-  color: rgb(22 33 58 / var(--tw-text-opacity, 1));
+  color: rgb(43 41 41 / var(--tw-text-opacity, 1));
 }
 
 .text-dark {
   --tw-text-opacity: 1;
-  color: rgb(22 33 58 / var(--tw-text-opacity, 1));
+  color: rgb(43 41 41 / var(--tw-text-opacity, 1));
 }
 
 .text-transparent {
@@ -1251,31 +1251,31 @@ video {
 
 .text-white {
   --tw-text-opacity: 1;
-  color: rgb(246 239 217 / var(--tw-text-opacity, 1));
+  color: rgb(244 240 236 / var(--tw-text-opacity, 1));
 }
 
 .text-white\/30 {
-  color: rgb(246 239 217 / 0.3);
+  color: rgb(244 240 236 / 0.3);
 }
 
 .text-white\/40 {
-  color: rgb(246 239 217 / 0.4);
+  color: rgb(244 240 236 / 0.4);
 }
 
 .text-white\/50 {
-  color: rgb(246 239 217 / 0.5);
+  color: rgb(244 240 236 / 0.5);
 }
 
 .text-white\/60 {
-  color: rgb(246 239 217 / 0.6);
+  color: rgb(244 240 236 / 0.6);
 }
 
 .text-white\/70 {
-  color: rgb(246 239 217 / 0.7);
+  color: rgb(244 240 236 / 0.7);
 }
 
 .text-white\/80 {
-  color: rgb(246 239 217 / 0.8);
+  color: rgb(244 240 236 / 0.8);
 }
 
 .antialiased {
@@ -1312,7 +1312,7 @@ video {
 }
 
 html{
-  background:#16213a
+  background:#2b2929
 }
 
 @font-face{
@@ -1340,13 +1340,13 @@ html{
 .glow-hero{
   width:800px;
   height:800px;
-  background:radial-gradient(closest-side,rgba(242,193,78,.055),rgba(242,193,78,.04) 35%,rgba(242,193,78,.012) 70%,rgba(242,193,78,0))
+  background:radial-gradient(closest-side,rgba(255,143,0,.055),rgba(255,143,0,.04) 35%,rgba(255,143,0,.012) 70%,rgba(255,143,0,0))
 }
 
 .glow-cta{
   width:640px;
   height:640px;
-  background:radial-gradient(closest-side,rgba(242,193,78,.045),rgba(242,193,78,.03) 35%,rgba(242,193,78,.01) 70%,rgba(242,193,78,0))
+  background:radial-gradient(closest-side,rgba(255,143,0,.045),rgba(255,143,0,.03) 35%,rgba(255,143,0,.01) 70%,rgba(255,143,0,0))
 }
 
 .hide-scrollbar::-webkit-scrollbar{
@@ -1366,8 +1366,8 @@ html{
   transform:translateY(-200%);
   border-radius:.75rem;
   padding:.75rem 1rem;
-  background:#f6efd9;
-  color:#16213a;
+  background:#f4f0ec;
+  color:#2b2929;
   font-weight:600
 }
 
@@ -1394,13 +1394,13 @@ html{
 /* Nav: the link for the section you are in lights up */
 
 .nav-links a.is-current{
-  color:rgb(242,193,78);
-  background:rgba(242,193,78,.14)
+  color:rgb(255,143,0);
+  background:rgba(255,143,0,.14)
 }
 
 .nav-links a:last-child.is-current{
-  color:#16213a;
-  background:rgb(242,193,78)
+  color:#2b2929;
+  background:rgb(255,143,0)
 }
 
 details>summary::-webkit-details-marker{
@@ -1574,7 +1574,7 @@ details>summary::-webkit-details-marker{
   height:900px;
   margin-left:-450px;
   pointer-events:none;
-  background:radial-gradient(closest-side,rgba(242,193,78,.07),rgba(242,193,78,.025) 55%,rgba(242,193,78,0))
+  background:radial-gradient(closest-side,rgba(255,143,0,.07),rgba(255,143,0,.025) 55%,rgba(255,143,0,0))
 }
 
 .foot-phrase{
@@ -1606,8 +1606,8 @@ details>summary::-webkit-details-marker{
 .outline-text{
   color:transparent;
   -webkit-text-fill-color:transparent;
-  -webkit-text-stroke:1px rgba(242,193,78,.7);
-  background-image:linear-gradient(100deg,rgba(246,239,217,.02),rgba(246,239,217,.22) 35%,rgba(242,193,78,.08) 55%,rgba(246,239,217,.24) 75%,rgba(246,239,217,.02));
+  -webkit-text-stroke:1px rgba(255,143,0,.7);
+  background-image:linear-gradient(100deg,rgba(244,240,236,.02),rgba(244,240,236,.22) 35%,rgba(255,143,0,.08) 55%,rgba(244,240,236,.24) 75%,rgba(244,240,236,.02));
   -webkit-background-clip:text;
   background-clip:text
 }
@@ -1620,7 +1620,7 @@ details>summary::-webkit-details-marker{
   justify-content:space-between;
   padding:clamp(20px,4vw,40px);
   border-radius:inherit;
-  background:var(--grain),radial-gradient(60% 80% at var(--x,50%) 110%,rgba(242,193,78,.22),rgba(242,193,78,0) 70%),linear-gradient(#111b31,#0c1426);
+  background:var(--grain),radial-gradient(60% 80% at var(--x,50%) 110%,rgba(255,143,0,.22),rgba(255,143,0,0) 70%),linear-gradient(#1f1d1d,#181616);
   background-size:220px,auto,auto;
   background-blend-mode:overlay,normal,normal
 }
@@ -1630,7 +1630,7 @@ details>summary::-webkit-details-marker{
   font-weight:700;
   letter-spacing:-.05em;
   line-height:1;
-  color:#f6efd9
+  color:#f4f0ec
 }
 
 .cover-n{
@@ -1639,14 +1639,14 @@ details>summary::-webkit-details-marker{
   font-weight:700;
   letter-spacing:.03em;
   text-transform:uppercase;
-  color:rgba(246,239,217,.4)
+  color:rgba(244,240,236,.4)
 }
 
 .cta-grid{
   position:absolute;
   inset:0;
   pointer-events:none;
-  background-image:linear-gradient(rgba(246,239,217,.12) 1px,transparent 1px),linear-gradient(90deg,rgba(246,239,217,.12) 1px,transparent 1px);
+  background-image:linear-gradient(rgba(244,240,236,.12) 1px,transparent 1px),linear-gradient(90deg,rgba(244,240,236,.12) 1px,transparent 1px);
   background-size:64px 64px;
   background-position:center;
   -webkit-mask-image:radial-gradient(ellipse 70% 65% at 50% 50%,#000 25%,transparent 100%);
@@ -1670,7 +1670,7 @@ details>summary::-webkit-details-marker{
   position:absolute;
   inset:0;
   opacity:.55;
-  background:linear-gradient(115deg,rgba(242,193,78,.55) 0%,rgba(246,239,217,1) 22%,rgba(242,193,78,.7) 40%,rgba(246,239,217,.95) 58%,rgba(242,193,78,.6) 78%,rgba(246,239,217,1) 100%);
+  background:linear-gradient(115deg,rgba(255,143,0,.55) 0%,rgba(244,240,236,1) 22%,rgba(255,143,0,.7) 40%,rgba(244,240,236,.95) 58%,rgba(255,143,0,.6) 78%,rgba(244,240,236,1) 100%);
   -webkit-mask-image:linear-gradient(#000 1px,transparent 1px),linear-gradient(90deg,#000 1px,transparent 1px);
   mask-image:linear-gradient(#000 1px,transparent 1px),linear-gradient(90deg,#000 1px,transparent 1px);
   -webkit-mask-size:64px 64px;
@@ -1723,7 +1723,7 @@ details>summary::-webkit-details-marker{
 /* Static film grain (overlay-blended into each surface's own colour) */
 
 :root{
-  --grain:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='.7 0 0 0 .15 .7 0 0 0 .15 .7 0 0 0 .15 0 0 0 0 1'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")
+  --grain:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n' color-interpolation-filters='sRGB'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='.9 0 0 0 .05 .9 0 0 0 .05 .9 0 0 0 .05 0 0 0 0 1'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")
 }
 
 .grain{
@@ -1743,7 +1743,7 @@ details>summary::-webkit-details-marker{
   border-radius:inherit;
   padding:1px;
   pointer-events:none;
-  background:linear-gradient(135deg,rgba(242,193,78,.7),rgba(246,239,217,.2) 35%,rgba(242,193,78,.55) 62%,rgba(246,239,217,.16));
+  background:linear-gradient(135deg,rgba(255,143,0,.7),rgba(244,240,236,.2) 35%,rgba(255,143,0,.55) 62%,rgba(244,240,236,.16));
   -webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);
   -webkit-mask-composite:xor;
   mask-composite:exclude
@@ -1771,42 +1771,42 @@ details>summary::-webkit-details-marker{
 
 .selection\:bg-accent *::-moz-selection {
   --tw-bg-opacity: 1;
-  background-color: rgb(242 193 78 / var(--tw-bg-opacity, 1));
+  background-color: rgb(255 143 0 / var(--tw-bg-opacity, 1));
 }
 
 .selection\:bg-accent *::selection {
   --tw-bg-opacity: 1;
-  background-color: rgb(242 193 78 / var(--tw-bg-opacity, 1));
+  background-color: rgb(255 143 0 / var(--tw-bg-opacity, 1));
 }
 
 .selection\:text-white *::-moz-selection {
   --tw-text-opacity: 1;
-  color: rgb(246 239 217 / var(--tw-text-opacity, 1));
+  color: rgb(244 240 236 / var(--tw-text-opacity, 1));
 }
 
 .selection\:text-white *::selection {
   --tw-text-opacity: 1;
-  color: rgb(246 239 217 / var(--tw-text-opacity, 1));
+  color: rgb(244 240 236 / var(--tw-text-opacity, 1));
 }
 
 .selection\:bg-accent::-moz-selection {
   --tw-bg-opacity: 1;
-  background-color: rgb(242 193 78 / var(--tw-bg-opacity, 1));
+  background-color: rgb(255 143 0 / var(--tw-bg-opacity, 1));
 }
 
 .selection\:bg-accent::selection {
   --tw-bg-opacity: 1;
-  background-color: rgb(242 193 78 / var(--tw-bg-opacity, 1));
+  background-color: rgb(255 143 0 / var(--tw-bg-opacity, 1));
 }
 
 .selection\:text-white::-moz-selection {
   --tw-text-opacity: 1;
-  color: rgb(246 239 217 / var(--tw-text-opacity, 1));
+  color: rgb(244 240 236 / var(--tw-text-opacity, 1));
 }
 
 .selection\:text-white::selection {
   --tw-text-opacity: 1;
-  color: rgb(246 239 217 / var(--tw-text-opacity, 1));
+  color: rgb(244 240 236 / var(--tw-text-opacity, 1));
 }
 
 .hover\:scale-105:hover {
@@ -1817,32 +1817,32 @@ details>summary::-webkit-details-marker{
 
 .hover\:border-accent:hover {
   --tw-border-opacity: 1;
-  border-color: rgb(242 193 78 / var(--tw-border-opacity, 1));
+  border-color: rgb(255 143 0 / var(--tw-border-opacity, 1));
 }
 
 .hover\:bg-accent:hover {
   --tw-bg-opacity: 1;
-  background-color: rgb(242 193 78 / var(--tw-bg-opacity, 1));
+  background-color: rgb(255 143 0 / var(--tw-bg-opacity, 1));
 }
 
 .hover\:bg-white:hover {
   --tw-bg-opacity: 1;
-  background-color: rgb(246 239 217 / var(--tw-bg-opacity, 1));
+  background-color: rgb(244 240 236 / var(--tw-bg-opacity, 1));
 }
 
 .hover\:text-accent:hover {
   --tw-text-opacity: 1;
-  color: rgb(242 193 78 / var(--tw-text-opacity, 1));
+  color: rgb(255 143 0 / var(--tw-text-opacity, 1));
 }
 
 .hover\:text-dark:hover {
   --tw-text-opacity: 1;
-  color: rgb(22 33 58 / var(--tw-text-opacity, 1));
+  color: rgb(43 41 41 / var(--tw-text-opacity, 1));
 }
 
 .hover\:text-white:hover {
   --tw-text-opacity: 1;
-  color: rgb(246 239 217 / var(--tw-text-opacity, 1));
+  color: rgb(244 240 236 / var(--tw-text-opacity, 1));
 }
 
 .active\:cursor-grabbing:active {
@@ -1934,11 +1934,11 @@ details>summary::-webkit-details-marker{
   font-display:swap
 }
 
-:root{--cur:url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='26' height='36' shape-rendering='crispEdges'><rect x='0' y='24' width='2' height='2' fill='%2316213a'/><rect x='0' y='18' width='2' height='2' fill='%2316213a'/><rect x='0' y='30' width='2' height='2' fill='%2316213a'/><rect x='10' y='8' width='2' height='2' fill='%2316213a'/><rect x='8' y='4' width='2' height='2' fill='%2316213a'/><rect x='12' y='10' width='2' height='2' fill='%2316213a'/><rect x='10' y='32' width='2' height='2' fill='%2316213a'/><rect x='8' y='28' width='2' height='2' fill='%2316213a'/><rect x='12' y='34' width='2' height='2' fill='%2316213a'/><rect x='20' y='18' width='2' height='2' fill='%2316213a'/><rect x='18' y='14' width='2' height='2' fill='%2316213a'/><rect x='18' y='26' width='2' height='2' fill='%2316213a'/><rect x='4' y='2' width='2' height='2' fill='%2316213a'/><rect x='22' y='20' width='2' height='2' fill='%2316213a'/><rect x='18' y='32' width='2' height='2' fill='%2316213a'/><rect x='2' y='30' width='2' height='2' fill='%2316213a'/><rect x='0' y='0' width='2' height='2' fill='%2316213a'/><rect x='0' y='10' width='2' height='2' fill='%2316213a'/><rect x='14' y='12' width='2' height='2' fill='%2316213a'/><rect x='16' y='22' width='2' height='2' fill='%2316213a'/><rect x='0' y='16' width='2' height='2' fill='%2316213a'/><rect x='0' y='4' width='2' height='2' fill='%2316213a'/><rect x='16' y='34' width='2' height='2' fill='%2316213a'/><rect x='0' y='22' width='2' height='2' fill='%2316213a'/><rect x='10' y='6' width='2' height='2' fill='%2316213a'/><rect x='0' y='28' width='2' height='2' fill='%2316213a'/><rect x='10' y='30' width='2' height='2' fill='%2316213a'/><rect x='8' y='26' width='2' height='2' fill='%2316213a'/><rect x='12' y='8' width='2' height='2' fill='%2316213a'/><rect x='2' y='0' width='2' height='2' fill='%2316213a'/><rect x='20' y='16' width='2' height='2' fill='%2316213a'/><rect x='20' y='22' width='2' height='2' fill='%2316213a'/><rect x='12' y='32' width='2' height='2' fill='%2316213a'/><rect x='18' y='30' width='2' height='2' fill='%2316213a'/><rect x='6' y='4' width='2' height='2' fill='%2316213a'/><rect x='22' y='18' width='2' height='2' fill='%2316213a'/><rect x='4' y='30' width='2' height='2' fill='%2316213a'/><rect x='14' y='10' width='2' height='2' fill='%2316213a'/><rect x='6' y='28' width='2' height='2' fill='%2316213a'/><rect x='0' y='2' width='2' height='2' fill='%2316213a'/><rect x='16' y='14' width='2' height='2' fill='%2316213a'/><rect x='16' y='26' width='2' height='2' fill='%2316213a'/><rect x='14' y='22' width='2' height='2' fill='%2316213a'/><rect x='0' y='20' width='2' height='2' fill='%2316213a'/><rect x='0' y='8' width='2' height='2' fill='%2316213a'/><rect x='0' y='14' width='2' height='2' fill='%2316213a'/><rect x='14' y='34' width='2' height='2' fill='%2316213a'/><rect x='8' y='6' width='2' height='2' fill='%2316213a'/><rect x='0' y='6' width='2' height='2' fill='%2316213a'/><rect x='0' y='26' width='2' height='2' fill='%2316213a'/><rect x='8' y='24' width='2' height='2' fill='%2316213a'/><rect x='10' y='28' width='2' height='2' fill='%2316213a'/><rect x='18' y='16' width='2' height='2' fill='%2316213a'/><rect x='18' y='22' width='2' height='2' fill='%2316213a'/><rect x='4' y='0' width='2' height='2' fill='%2316213a'/><rect x='18' y='34' width='2' height='2' fill='%2316213a'/><rect x='6' y='2' width='2' height='2' fill='%2316213a'/><rect x='18' y='28' width='2' height='2' fill='%2316213a'/><rect x='22' y='22' width='2' height='2' fill='%2316213a'/><rect x='4' y='28' width='2' height='2' fill='%2316213a'/><rect x='6' y='26' width='2' height='2' fill='%2316213a'/><rect x='16' y='12' width='2' height='2' fill='%2316213a'/><rect x='16' y='24' width='2' height='2' fill='%2316213a'/><rect x='0' y='12' width='2' height='2' fill='%2316213a'/><rect x='10' y='20' width='2' height='2' fill='%23f6efd9'/><rect x='12' y='22' width='2' height='2' fill='%23f6efd9'/><rect x='18' y='20' width='2' height='2' fill='%23f6efd9'/><rect x='2' y='12' width='2' height='2' fill='%23f6efd9'/><rect x='6' y='6' width='2' height='2' fill='%23f6efd9'/><rect x='6' y='24' width='2' height='2' fill='%23f6efd9'/><rect x='14' y='24' width='2' height='2' fill='%23f6efd9'/><rect x='8' y='14' width='2' height='2' fill='%23f6efd9'/><rect x='12' y='26' width='2' height='2' fill='%23f6efd9'/><rect x='2' y='16' width='2' height='2' fill='%23f6efd9'/><rect x='6' y='10' width='2' height='2' fill='%23f6efd9'/><rect x='4' y='18' width='2' height='2' fill='%23f6efd9'/><rect x='14' y='28' width='2' height='2' fill='%23f6efd9'/><rect x='8' y='18' width='2' height='2' fill='%23f6efd9'/><rect x='12' y='12' width='2' height='2' fill='%23f6efd9'/><rect x='2' y='2' width='2' height='2' fill='%23f6efd9'/><rect x='12' y='30' width='2' height='2' fill='%23f6efd9'/><rect x='2' y='20' width='2' height='2' fill='%23f6efd9'/><rect x='4' y='22' width='2' height='2' fill='%23f6efd9'/><rect x='14' y='14' width='2' height='2' fill='%23f6efd9'/><rect x='16' y='30' width='2' height='2' fill='%23f6efd9'/><rect x='8' y='22' width='2' height='2' fill='%23f6efd9'/><rect x='12' y='16' width='2' height='2' fill='%23f6efd9'/><rect x='2' y='6' width='2' height='2' fill='%23f6efd9'/><rect x='4' y='8' width='2' height='2' fill='%23f6efd9'/><rect x='4' y='26' width='2' height='2' fill='%23f6efd9'/><rect x='16' y='16' width='2' height='2' fill='%23f6efd9'/><rect x='8' y='8' width='2' height='2' fill='%23f6efd9'/><rect x='12' y='20' width='2' height='2' fill='%23f6efd9'/><rect x='10' y='24' width='2' height='2' fill='%23f6efd9'/><rect x='4' y='12' width='2' height='2' fill='%23f6efd9'/><rect x='16' y='20' width='2' height='2' fill='%23f6efd9'/><rect x='8' y='12' width='2' height='2' fill='%23f6efd9'/><rect x='10' y='10' width='2' height='2' fill='%23f6efd9'/><rect x='12' y='24' width='2' height='2' fill='%23f6efd9'/><rect x='20' y='20' width='2' height='2' fill='%23f6efd9'/><rect x='4' y='16' width='2' height='2' fill='%23f6efd9'/><rect x='6' y='14' width='2' height='2' fill='%23f6efd9'/><rect x='14' y='32' width='2' height='2' fill='%23f6efd9'/><rect x='8' y='16' width='2' height='2' fill='%23f6efd9'/><rect x='10' y='14' width='2' height='2' fill='%23f6efd9'/><rect x='12' y='28' width='2' height='2' fill='%23f6efd9'/><rect x='4' y='20' width='2' height='2' fill='%23f6efd9'/><rect x='2' y='24' width='2' height='2' fill='%23f6efd9'/><rect x='6' y='18' width='2' height='2' fill='%23f6efd9'/><rect x='14' y='18' width='2' height='2' fill='%23f6efd9'/><rect x='8' y='20' width='2' height='2' fill='%23f6efd9'/><rect x='12' y='14' width='2' height='2' fill='%23f6efd9'/><rect x='10' y='18' width='2' height='2' fill='%23f6efd9'/><rect x='18' y='18' width='2' height='2' fill='%23f6efd9'/><rect x='4' y='6' width='2' height='2' fill='%23f6efd9'/><rect x='2' y='10' width='2' height='2' fill='%23f6efd9'/><rect x='4' y='24' width='2' height='2' fill='%23f6efd9'/><rect x='2' y='28' width='2' height='2' fill='%23f6efd9'/><rect x='6' y='22' width='2' height='2' fill='%23f6efd9'/><rect x='10' y='22' width='2' height='2' fill='%23f6efd9'/><rect x='4' y='10' width='2' height='2' fill='%23f6efd9'/><rect x='2' y='14' width='2' height='2' fill='%23f6efd9'/><rect x='6' y='8' width='2' height='2' fill='%23f6efd9'/><rect x='14' y='26' width='2' height='2' fill='%23f6efd9'/><rect x='8' y='10' width='2' height='2' fill='%23f6efd9'/><rect x='10' y='26' width='2' height='2' fill='%23f6efd9'/><rect x='4' y='14' width='2' height='2' fill='%23f6efd9'/><rect x='2' y='18' width='2' height='2' fill='%23f6efd9'/><rect x='6' y='12' width='2' height='2' fill='%23f6efd9'/><rect x='14' y='30' width='2' height='2' fill='%23f6efd9'/><rect x='16' y='28' width='2' height='2' fill='%23f6efd9'/><rect x='10' y='12' width='2' height='2' fill='%23f6efd9'/><rect x='2' y='4' width='2' height='2' fill='%23f6efd9'/><rect x='2' y='22' width='2' height='2' fill='%23f6efd9'/><rect x='6' y='16' width='2' height='2' fill='%23f6efd9'/><rect x='14' y='16' width='2' height='2' fill='%23f6efd9'/><rect x='16' y='32' width='2' height='2' fill='%23f6efd9'/><rect x='10' y='16' width='2' height='2' fill='%23f6efd9'/><rect x='12' y='18' width='2' height='2' fill='%23f6efd9'/><rect x='4' y='4' width='2' height='2' fill='%23f6efd9'/><rect x='2' y='8' width='2' height='2' fill='%23f6efd9'/><rect x='2' y='26' width='2' height='2' fill='%23f6efd9'/><rect x='6' y='20' width='2' height='2' fill='%23f6efd9'/><rect x='14' y='20' width='2' height='2' fill='%23f6efd9'/><rect x='16' y='18' width='2' height='2' fill='%23f6efd9'/></svg>") 2 2;--cur-link:url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='28' height='32' shape-rendering='crispEdges'><rect x='0' y='18' width='2' height='2' fill='%2316213a'/><rect x='8' y='0' width='2' height='2' fill='%2316213a'/><rect x='26' y='16' width='2' height='2' fill='%2316213a'/><rect x='26' y='22' width='2' height='2' fill='%2316213a'/><rect x='12' y='0' width='2' height='2' fill='%2316213a'/><rect x='8' y='28' width='2' height='2' fill='%2316213a'/><rect x='18' y='8' width='2' height='2' fill='%2316213a'/><rect x='24' y='12' width='2' height='2' fill='%2316213a'/><rect x='6' y='6' width='2' height='2' fill='%2316213a'/><rect x='20' y='30' width='2' height='2' fill='%2316213a'/><rect x='2' y='12' width='2' height='2' fill='%2316213a'/><rect x='2' y='18' width='2' height='2' fill='%2316213a'/><rect x='6' y='12' width='2' height='2' fill='%2316213a'/><rect x='22' y='26' width='2' height='2' fill='%2316213a'/><rect x='4' y='20' width='2' height='2' fill='%2316213a'/><rect x='6' y='24' width='2' height='2' fill='%2316213a'/><rect x='24' y='24' width='2' height='2' fill='%2316213a'/><rect x='16' y='4' width='2' height='2' fill='%2316213a'/><rect x='0' y='16' width='2' height='2' fill='%2316213a'/><rect x='14' y='30' width='2' height='2' fill='%2316213a'/><rect x='8' y='2' width='2' height='2' fill='%2316213a'/><rect x='26' y='20' width='2' height='2' fill='%2316213a'/><rect x='26' y='14' width='2' height='2' fill='%2316213a'/><rect x='10' y='30' width='2' height='2' fill='%2316213a'/><rect x='8' y='26' width='2' height='2' fill='%2316213a'/><rect x='24' y='10' width='2' height='2' fill='%2316213a'/><rect x='20' y='10' width='2' height='2' fill='%2316213a'/><rect x='6' y='10' width='2' height='2' fill='%2316213a'/><rect x='18' y='30' width='2' height='2' fill='%2316213a'/><rect x='24' y='22' width='2' height='2' fill='%2316213a'/><rect x='6' y='4' width='2' height='2' fill='%2316213a'/><rect x='4' y='12' width='2' height='2' fill='%2316213a'/><rect x='4' y='24' width='2' height='2' fill='%2316213a'/><rect x='22' y='30' width='2' height='2' fill='%2316213a'/><rect x='16' y='2' width='2' height='2' fill='%2316213a'/><rect x='14' y='0' width='2' height='2' fill='%2316213a'/><rect x='0' y='12' width='2' height='2' fill='%2316213a'/><rect x='16' y='8' width='2' height='2' fill='%2316213a'/><rect x='0' y='14' width='2' height='2' fill='%2316213a'/><rect x='10' y='0' width='2' height='2' fill='%2316213a'/><rect x='26' y='12' width='2' height='2' fill='%2316213a'/><rect x='26' y='18' width='2' height='2' fill='%2316213a'/><rect x='8' y='30' width='2' height='2' fill='%2316213a'/><rect x='20' y='8' width='2' height='2' fill='%2316213a'/><rect x='12' y='30' width='2' height='2' fill='%2316213a'/><rect x='22' y='10' width='2' height='2' fill='%2316213a'/><rect x='2' y='20' width='2' height='2' fill='%2316213a'/><rect x='6' y='2' width='2' height='2' fill='%2316213a'/><rect x='22' y='28' width='2' height='2' fill='%2316213a'/><rect x='6' y='8' width='2' height='2' fill='%2316213a'/><rect x='24' y='26' width='2' height='2' fill='%2316213a'/><rect x='6' y='14' width='2' height='2' fill='%2316213a'/><rect x='6' y='26' width='2' height='2' fill='%2316213a'/><rect x='16' y='6' width='2' height='2' fill='%2316213a'/><rect x='14' y='2' width='2' height='2' fill='%2316213a'/><rect x='4' y='22' width='2' height='2' fill='%2316213a'/><rect x='16' y='30' width='2' height='2' fill='%2316213a'/><rect x='10' y='2' width='2' height='2' fill='%23f2c14e'/><rect x='10' y='20' width='2' height='2' fill='%23f2c14e'/><rect x='12' y='4' width='2' height='2' fill='%23f2c14e'/><rect x='12' y='22' width='2' height='2' fill='%23f2c14e'/><rect x='18' y='20' width='2' height='2' fill='%23f2c14e'/><rect x='22' y='14' width='2' height='2' fill='%23f2c14e'/><rect x='20' y='18' width='2' height='2' fill='%23f2c14e'/><rect x='14' y='6' width='2' height='2' fill='%23f2c14e'/><rect x='14' y='24' width='2' height='2' fill='%23f2c14e'/><rect x='16' y='22' width='2' height='2' fill='%23f2c14e'/><rect x='10' y='6' width='2' height='2' fill='%23f2c14e'/><rect x='8' y='14' width='2' height='2' fill='%23f2c14e'/><rect x='12' y='8' width='2' height='2' fill='%23f2c14e'/><rect x='12' y='26' width='2' height='2' fill='%23f2c14e'/><rect x='18' y='24' width='2' height='2' fill='%23f2c14e'/><rect x='20' y='22' width='2' height='2' fill='%23f2c14e'/><rect x='2' y='16' width='2' height='2' fill='%23f2c14e'/><rect x='24' y='16' width='2' height='2' fill='%23f2c14e'/><rect x='4' y='18' width='2' height='2' fill='%23f2c14e'/><rect x='14' y='10' width='2' height='2' fill='%23f2c14e'/><rect x='14' y='28' width='2' height='2' fill='%23f2c14e'/><rect x='16' y='26' width='2' height='2' fill='%23f2c14e'/><rect x='8' y='18' width='2' height='2' fill='%23f2c14e'/><rect x='12' y='12' width='2' height='2' fill='%23f2c14e'/><rect x='18' y='10' width='2' height='2' fill='%23f2c14e'/><rect x='20' y='26' width='2' height='2' fill='%23f2c14e'/><rect x='24' y='20' width='2' height='2' fill='%23f2c14e'/><rect x='14' y='14' width='2' height='2' fill='%23f2c14e'/><rect x='16' y='12' width='2' height='2' fill='%23f2c14e'/><rect x='8' y='4' width='2' height='2' fill='%23f2c14e'/><rect x='8' y='22' width='2' height='2' fill='%23f2c14e'/><rect x='12' y='16' width='2' height='2' fill='%23f2c14e'/><rect x='20' y='12' width='2' height='2' fill='%23f2c14e'/><rect x='16' y='16' width='2' height='2' fill='%23f2c14e'/><rect x='8' y='8' width='2' height='2' fill='%23f2c14e'/><rect x='12' y='2' width='2' height='2' fill='%23f2c14e'/><rect x='12' y='20' width='2' height='2' fill='%23f2c14e'/><rect x='10' y='24' width='2' height='2' fill='%23f2c14e'/><rect x='20' y='16' width='2' height='2' fill='%23f2c14e'/><rect x='22' y='18' width='2' height='2' fill='%23f2c14e'/><rect x='14' y='4' width='2' height='2' fill='%23f2c14e'/><rect x='16' y='20' width='2' height='2' fill='%23f2c14e'/><rect x='8' y='12' width='2' height='2' fill='%23f2c14e'/><rect x='12' y='6' width='2' height='2' fill='%23f2c14e'/><rect x='10' y='10' width='2' height='2' fill='%23f2c14e'/><rect x='12' y='24' width='2' height='2' fill='%23f2c14e'/><rect x='10' y='28' width='2' height='2' fill='%23f2c14e'/><rect x='20' y='20' width='2' height='2' fill='%23f2c14e'/><rect x='18' y='28' width='2' height='2' fill='%23f2c14e'/><rect x='22' y='22' width='2' height='2' fill='%23f2c14e'/><rect x='4' y='16' width='2' height='2' fill='%23f2c14e'/><rect x='16' y='24' width='2' height='2' fill='%23f2c14e'/><rect x='8' y='16' width='2' height='2' fill='%23f2c14e'/><rect x='12' y='10' width='2' height='2' fill='%23f2c14e'/><rect x='10' y='14' width='2' height='2' fill='%23f2c14e'/><rect x='12' y='28' width='2' height='2' fill='%23f2c14e'/><rect x='18' y='14' width='2' height='2' fill='%23f2c14e'/><rect x='6' y='18' width='2' height='2' fill='%23f2c14e'/><rect x='16' y='10' width='2' height='2' fill='%23f2c14e'/><rect x='14' y='18' width='2' height='2' fill='%23f2c14e'/><rect x='8' y='20' width='2' height='2' fill='%23f2c14e'/><rect x='12' y='14' width='2' height='2' fill='%23f2c14e'/><rect x='10' y='18' width='2' height='2' fill='%23f2c14e'/><rect x='18' y='18' width='2' height='2' fill='%23f2c14e'/><rect x='22' y='12' width='2' height='2' fill='%23f2c14e'/><rect x='6' y='22' width='2' height='2' fill='%23f2c14e'/><rect x='14' y='22' width='2' height='2' fill='%23f2c14e'/><rect x='8' y='6' width='2' height='2' fill='%23f2c14e'/><rect x='10' y='4' width='2' height='2' fill='%23f2c14e'/><rect x='8' y='24' width='2' height='2' fill='%23f2c14e'/><rect x='10' y='22' width='2' height='2' fill='%23f2c14e'/><rect x='18' y='22' width='2' height='2' fill='%23f2c14e'/><rect x='22' y='16' width='2' height='2' fill='%23f2c14e'/><rect x='2' y='14' width='2' height='2' fill='%23f2c14e'/><rect x='24' y='14' width='2' height='2' fill='%23f2c14e'/><rect x='14' y='8' width='2' height='2' fill='%23f2c14e'/><rect x='14' y='26' width='2' height='2' fill='%23f2c14e'/><rect x='8' y='10' width='2' height='2' fill='%23f2c14e'/><rect x='10' y='8' width='2' height='2' fill='%23f2c14e'/><rect x='10' y='26' width='2' height='2' fill='%23f2c14e'/><rect x='18' y='26' width='2' height='2' fill='%23f2c14e'/><rect x='22' y='20' width='2' height='2' fill='%23f2c14e'/><rect x='4' y='14' width='2' height='2' fill='%23f2c14e'/><rect x='24' y='18' width='2' height='2' fill='%23f2c14e'/><rect x='20' y='24' width='2' height='2' fill='%23f2c14e'/><rect x='14' y='12' width='2' height='2' fill='%23f2c14e'/><rect x='16' y='28' width='2' height='2' fill='%23f2c14e'/><rect x='10' y='12' width='2' height='2' fill='%23f2c14e'/><rect x='18' y='12' width='2' height='2' fill='%23f2c14e'/><rect x='22' y='24' width='2' height='2' fill='%23f2c14e'/><rect x='20' y='28' width='2' height='2' fill='%23f2c14e'/><rect x='6' y='16' width='2' height='2' fill='%23f2c14e'/><rect x='14' y='16' width='2' height='2' fill='%23f2c14e'/><rect x='16' y='14' width='2' height='2' fill='%23f2c14e'/><rect x='10' y='16' width='2' height='2' fill='%23f2c14e'/><rect x='12' y='18' width='2' height='2' fill='%23f2c14e'/><rect x='18' y='16' width='2' height='2' fill='%23f2c14e'/><rect x='20' y='14' width='2' height='2' fill='%23f2c14e'/><rect x='6' y='20' width='2' height='2' fill='%23f2c14e'/><rect x='14' y='20' width='2' height='2' fill='%23f2c14e'/><rect x='16' y='18' width='2' height='2' fill='%23f2c14e'/></svg>") 11 2}
+:root{--cur:url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='26' height='36' shape-rendering='crispEdges'><rect x='0' y='24' width='2' height='2' fill='%232b2929'/><rect x='0' y='18' width='2' height='2' fill='%232b2929'/><rect x='0' y='30' width='2' height='2' fill='%232b2929'/><rect x='10' y='8' width='2' height='2' fill='%232b2929'/><rect x='8' y='4' width='2' height='2' fill='%232b2929'/><rect x='12' y='10' width='2' height='2' fill='%232b2929'/><rect x='10' y='32' width='2' height='2' fill='%232b2929'/><rect x='8' y='28' width='2' height='2' fill='%232b2929'/><rect x='12' y='34' width='2' height='2' fill='%232b2929'/><rect x='20' y='18' width='2' height='2' fill='%232b2929'/><rect x='18' y='14' width='2' height='2' fill='%232b2929'/><rect x='18' y='26' width='2' height='2' fill='%232b2929'/><rect x='4' y='2' width='2' height='2' fill='%232b2929'/><rect x='22' y='20' width='2' height='2' fill='%232b2929'/><rect x='18' y='32' width='2' height='2' fill='%232b2929'/><rect x='2' y='30' width='2' height='2' fill='%232b2929'/><rect x='0' y='0' width='2' height='2' fill='%232b2929'/><rect x='0' y='10' width='2' height='2' fill='%232b2929'/><rect x='14' y='12' width='2' height='2' fill='%232b2929'/><rect x='16' y='22' width='2' height='2' fill='%232b2929'/><rect x='0' y='16' width='2' height='2' fill='%232b2929'/><rect x='0' y='4' width='2' height='2' fill='%232b2929'/><rect x='16' y='34' width='2' height='2' fill='%232b2929'/><rect x='0' y='22' width='2' height='2' fill='%232b2929'/><rect x='10' y='6' width='2' height='2' fill='%232b2929'/><rect x='0' y='28' width='2' height='2' fill='%232b2929'/><rect x='10' y='30' width='2' height='2' fill='%232b2929'/><rect x='8' y='26' width='2' height='2' fill='%232b2929'/><rect x='12' y='8' width='2' height='2' fill='%232b2929'/><rect x='2' y='0' width='2' height='2' fill='%232b2929'/><rect x='20' y='16' width='2' height='2' fill='%232b2929'/><rect x='20' y='22' width='2' height='2' fill='%232b2929'/><rect x='12' y='32' width='2' height='2' fill='%232b2929'/><rect x='18' y='30' width='2' height='2' fill='%232b2929'/><rect x='6' y='4' width='2' height='2' fill='%232b2929'/><rect x='22' y='18' width='2' height='2' fill='%232b2929'/><rect x='4' y='30' width='2' height='2' fill='%232b2929'/><rect x='14' y='10' width='2' height='2' fill='%232b2929'/><rect x='6' y='28' width='2' height='2' fill='%232b2929'/><rect x='0' y='2' width='2' height='2' fill='%232b2929'/><rect x='16' y='14' width='2' height='2' fill='%232b2929'/><rect x='16' y='26' width='2' height='2' fill='%232b2929'/><rect x='14' y='22' width='2' height='2' fill='%232b2929'/><rect x='0' y='20' width='2' height='2' fill='%232b2929'/><rect x='0' y='8' width='2' height='2' fill='%232b2929'/><rect x='0' y='14' width='2' height='2' fill='%232b2929'/><rect x='14' y='34' width='2' height='2' fill='%232b2929'/><rect x='8' y='6' width='2' height='2' fill='%232b2929'/><rect x='0' y='6' width='2' height='2' fill='%232b2929'/><rect x='0' y='26' width='2' height='2' fill='%232b2929'/><rect x='8' y='24' width='2' height='2' fill='%232b2929'/><rect x='10' y='28' width='2' height='2' fill='%232b2929'/><rect x='18' y='16' width='2' height='2' fill='%232b2929'/><rect x='18' y='22' width='2' height='2' fill='%232b2929'/><rect x='4' y='0' width='2' height='2' fill='%232b2929'/><rect x='18' y='34' width='2' height='2' fill='%232b2929'/><rect x='6' y='2' width='2' height='2' fill='%232b2929'/><rect x='18' y='28' width='2' height='2' fill='%232b2929'/><rect x='22' y='22' width='2' height='2' fill='%232b2929'/><rect x='4' y='28' width='2' height='2' fill='%232b2929'/><rect x='6' y='26' width='2' height='2' fill='%232b2929'/><rect x='16' y='12' width='2' height='2' fill='%232b2929'/><rect x='16' y='24' width='2' height='2' fill='%232b2929'/><rect x='0' y='12' width='2' height='2' fill='%232b2929'/><rect x='10' y='20' width='2' height='2' fill='%23f4f0ec'/><rect x='12' y='22' width='2' height='2' fill='%23f4f0ec'/><rect x='18' y='20' width='2' height='2' fill='%23f4f0ec'/><rect x='2' y='12' width='2' height='2' fill='%23f4f0ec'/><rect x='6' y='6' width='2' height='2' fill='%23f4f0ec'/><rect x='6' y='24' width='2' height='2' fill='%23f4f0ec'/><rect x='14' y='24' width='2' height='2' fill='%23f4f0ec'/><rect x='8' y='14' width='2' height='2' fill='%23f4f0ec'/><rect x='12' y='26' width='2' height='2' fill='%23f4f0ec'/><rect x='2' y='16' width='2' height='2' fill='%23f4f0ec'/><rect x='6' y='10' width='2' height='2' fill='%23f4f0ec'/><rect x='4' y='18' width='2' height='2' fill='%23f4f0ec'/><rect x='14' y='28' width='2' height='2' fill='%23f4f0ec'/><rect x='8' y='18' width='2' height='2' fill='%23f4f0ec'/><rect x='12' y='12' width='2' height='2' fill='%23f4f0ec'/><rect x='2' y='2' width='2' height='2' fill='%23f4f0ec'/><rect x='12' y='30' width='2' height='2' fill='%23f4f0ec'/><rect x='2' y='20' width='2' height='2' fill='%23f4f0ec'/><rect x='4' y='22' width='2' height='2' fill='%23f4f0ec'/><rect x='14' y='14' width='2' height='2' fill='%23f4f0ec'/><rect x='16' y='30' width='2' height='2' fill='%23f4f0ec'/><rect x='8' y='22' width='2' height='2' fill='%23f4f0ec'/><rect x='12' y='16' width='2' height='2' fill='%23f4f0ec'/><rect x='2' y='6' width='2' height='2' fill='%23f4f0ec'/><rect x='4' y='8' width='2' height='2' fill='%23f4f0ec'/><rect x='4' y='26' width='2' height='2' fill='%23f4f0ec'/><rect x='16' y='16' width='2' height='2' fill='%23f4f0ec'/><rect x='8' y='8' width='2' height='2' fill='%23f4f0ec'/><rect x='12' y='20' width='2' height='2' fill='%23f4f0ec'/><rect x='10' y='24' width='2' height='2' fill='%23f4f0ec'/><rect x='4' y='12' width='2' height='2' fill='%23f4f0ec'/><rect x='16' y='20' width='2' height='2' fill='%23f4f0ec'/><rect x='8' y='12' width='2' height='2' fill='%23f4f0ec'/><rect x='10' y='10' width='2' height='2' fill='%23f4f0ec'/><rect x='12' y='24' width='2' height='2' fill='%23f4f0ec'/><rect x='20' y='20' width='2' height='2' fill='%23f4f0ec'/><rect x='4' y='16' width='2' height='2' fill='%23f4f0ec'/><rect x='6' y='14' width='2' height='2' fill='%23f4f0ec'/><rect x='14' y='32' width='2' height='2' fill='%23f4f0ec'/><rect x='8' y='16' width='2' height='2' fill='%23f4f0ec'/><rect x='10' y='14' width='2' height='2' fill='%23f4f0ec'/><rect x='12' y='28' width='2' height='2' fill='%23f4f0ec'/><rect x='4' y='20' width='2' height='2' fill='%23f4f0ec'/><rect x='2' y='24' width='2' height='2' fill='%23f4f0ec'/><rect x='6' y='18' width='2' height='2' fill='%23f4f0ec'/><rect x='14' y='18' width='2' height='2' fill='%23f4f0ec'/><rect x='8' y='20' width='2' height='2' fill='%23f4f0ec'/><rect x='12' y='14' width='2' height='2' fill='%23f4f0ec'/><rect x='10' y='18' width='2' height='2' fill='%23f4f0ec'/><rect x='18' y='18' width='2' height='2' fill='%23f4f0ec'/><rect x='4' y='6' width='2' height='2' fill='%23f4f0ec'/><rect x='2' y='10' width='2' height='2' fill='%23f4f0ec'/><rect x='4' y='24' width='2' height='2' fill='%23f4f0ec'/><rect x='2' y='28' width='2' height='2' fill='%23f4f0ec'/><rect x='6' y='22' width='2' height='2' fill='%23f4f0ec'/><rect x='10' y='22' width='2' height='2' fill='%23f4f0ec'/><rect x='4' y='10' width='2' height='2' fill='%23f4f0ec'/><rect x='2' y='14' width='2' height='2' fill='%23f4f0ec'/><rect x='6' y='8' width='2' height='2' fill='%23f4f0ec'/><rect x='14' y='26' width='2' height='2' fill='%23f4f0ec'/><rect x='8' y='10' width='2' height='2' fill='%23f4f0ec'/><rect x='10' y='26' width='2' height='2' fill='%23f4f0ec'/><rect x='4' y='14' width='2' height='2' fill='%23f4f0ec'/><rect x='2' y='18' width='2' height='2' fill='%23f4f0ec'/><rect x='6' y='12' width='2' height='2' fill='%23f4f0ec'/><rect x='14' y='30' width='2' height='2' fill='%23f4f0ec'/><rect x='16' y='28' width='2' height='2' fill='%23f4f0ec'/><rect x='10' y='12' width='2' height='2' fill='%23f4f0ec'/><rect x='2' y='4' width='2' height='2' fill='%23f4f0ec'/><rect x='2' y='22' width='2' height='2' fill='%23f4f0ec'/><rect x='6' y='16' width='2' height='2' fill='%23f4f0ec'/><rect x='14' y='16' width='2' height='2' fill='%23f4f0ec'/><rect x='16' y='32' width='2' height='2' fill='%23f4f0ec'/><rect x='10' y='16' width='2' height='2' fill='%23f4f0ec'/><rect x='12' y='18' width='2' height='2' fill='%23f4f0ec'/><rect x='4' y='4' width='2' height='2' fill='%23f4f0ec'/><rect x='2' y='8' width='2' height='2' fill='%23f4f0ec'/><rect x='2' y='26' width='2' height='2' fill='%23f4f0ec'/><rect x='6' y='20' width='2' height='2' fill='%23f4f0ec'/><rect x='14' y='20' width='2' height='2' fill='%23f4f0ec'/><rect x='16' y='18' width='2' height='2' fill='%23f4f0ec'/></svg>") 2 2;--cur-link:url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='28' height='32' shape-rendering='crispEdges'><rect x='0' y='18' width='2' height='2' fill='%232b2929'/><rect x='8' y='0' width='2' height='2' fill='%232b2929'/><rect x='26' y='16' width='2' height='2' fill='%232b2929'/><rect x='26' y='22' width='2' height='2' fill='%232b2929'/><rect x='12' y='0' width='2' height='2' fill='%232b2929'/><rect x='8' y='28' width='2' height='2' fill='%232b2929'/><rect x='18' y='8' width='2' height='2' fill='%232b2929'/><rect x='24' y='12' width='2' height='2' fill='%232b2929'/><rect x='6' y='6' width='2' height='2' fill='%232b2929'/><rect x='20' y='30' width='2' height='2' fill='%232b2929'/><rect x='2' y='12' width='2' height='2' fill='%232b2929'/><rect x='2' y='18' width='2' height='2' fill='%232b2929'/><rect x='6' y='12' width='2' height='2' fill='%232b2929'/><rect x='22' y='26' width='2' height='2' fill='%232b2929'/><rect x='4' y='20' width='2' height='2' fill='%232b2929'/><rect x='6' y='24' width='2' height='2' fill='%232b2929'/><rect x='24' y='24' width='2' height='2' fill='%232b2929'/><rect x='16' y='4' width='2' height='2' fill='%232b2929'/><rect x='0' y='16' width='2' height='2' fill='%232b2929'/><rect x='14' y='30' width='2' height='2' fill='%232b2929'/><rect x='8' y='2' width='2' height='2' fill='%232b2929'/><rect x='26' y='20' width='2' height='2' fill='%232b2929'/><rect x='26' y='14' width='2' height='2' fill='%232b2929'/><rect x='10' y='30' width='2' height='2' fill='%232b2929'/><rect x='8' y='26' width='2' height='2' fill='%232b2929'/><rect x='24' y='10' width='2' height='2' fill='%232b2929'/><rect x='20' y='10' width='2' height='2' fill='%232b2929'/><rect x='6' y='10' width='2' height='2' fill='%232b2929'/><rect x='18' y='30' width='2' height='2' fill='%232b2929'/><rect x='24' y='22' width='2' height='2' fill='%232b2929'/><rect x='6' y='4' width='2' height='2' fill='%232b2929'/><rect x='4' y='12' width='2' height='2' fill='%232b2929'/><rect x='4' y='24' width='2' height='2' fill='%232b2929'/><rect x='22' y='30' width='2' height='2' fill='%232b2929'/><rect x='16' y='2' width='2' height='2' fill='%232b2929'/><rect x='14' y='0' width='2' height='2' fill='%232b2929'/><rect x='0' y='12' width='2' height='2' fill='%232b2929'/><rect x='16' y='8' width='2' height='2' fill='%232b2929'/><rect x='0' y='14' width='2' height='2' fill='%232b2929'/><rect x='10' y='0' width='2' height='2' fill='%232b2929'/><rect x='26' y='12' width='2' height='2' fill='%232b2929'/><rect x='26' y='18' width='2' height='2' fill='%232b2929'/><rect x='8' y='30' width='2' height='2' fill='%232b2929'/><rect x='20' y='8' width='2' height='2' fill='%232b2929'/><rect x='12' y='30' width='2' height='2' fill='%232b2929'/><rect x='22' y='10' width='2' height='2' fill='%232b2929'/><rect x='2' y='20' width='2' height='2' fill='%232b2929'/><rect x='6' y='2' width='2' height='2' fill='%232b2929'/><rect x='22' y='28' width='2' height='2' fill='%232b2929'/><rect x='6' y='8' width='2' height='2' fill='%232b2929'/><rect x='24' y='26' width='2' height='2' fill='%232b2929'/><rect x='6' y='14' width='2' height='2' fill='%232b2929'/><rect x='6' y='26' width='2' height='2' fill='%232b2929'/><rect x='16' y='6' width='2' height='2' fill='%232b2929'/><rect x='14' y='2' width='2' height='2' fill='%232b2929'/><rect x='4' y='22' width='2' height='2' fill='%232b2929'/><rect x='16' y='30' width='2' height='2' fill='%232b2929'/><rect x='10' y='2' width='2' height='2' fill='%23ff8f00'/><rect x='10' y='20' width='2' height='2' fill='%23ff8f00'/><rect x='12' y='4' width='2' height='2' fill='%23ff8f00'/><rect x='12' y='22' width='2' height='2' fill='%23ff8f00'/><rect x='18' y='20' width='2' height='2' fill='%23ff8f00'/><rect x='22' y='14' width='2' height='2' fill='%23ff8f00'/><rect x='20' y='18' width='2' height='2' fill='%23ff8f00'/><rect x='14' y='6' width='2' height='2' fill='%23ff8f00'/><rect x='14' y='24' width='2' height='2' fill='%23ff8f00'/><rect x='16' y='22' width='2' height='2' fill='%23ff8f00'/><rect x='10' y='6' width='2' height='2' fill='%23ff8f00'/><rect x='8' y='14' width='2' height='2' fill='%23ff8f00'/><rect x='12' y='8' width='2' height='2' fill='%23ff8f00'/><rect x='12' y='26' width='2' height='2' fill='%23ff8f00'/><rect x='18' y='24' width='2' height='2' fill='%23ff8f00'/><rect x='20' y='22' width='2' height='2' fill='%23ff8f00'/><rect x='2' y='16' width='2' height='2' fill='%23ff8f00'/><rect x='24' y='16' width='2' height='2' fill='%23ff8f00'/><rect x='4' y='18' width='2' height='2' fill='%23ff8f00'/><rect x='14' y='10' width='2' height='2' fill='%23ff8f00'/><rect x='14' y='28' width='2' height='2' fill='%23ff8f00'/><rect x='16' y='26' width='2' height='2' fill='%23ff8f00'/><rect x='8' y='18' width='2' height='2' fill='%23ff8f00'/><rect x='12' y='12' width='2' height='2' fill='%23ff8f00'/><rect x='18' y='10' width='2' height='2' fill='%23ff8f00'/><rect x='20' y='26' width='2' height='2' fill='%23ff8f00'/><rect x='24' y='20' width='2' height='2' fill='%23ff8f00'/><rect x='14' y='14' width='2' height='2' fill='%23ff8f00'/><rect x='16' y='12' width='2' height='2' fill='%23ff8f00'/><rect x='8' y='4' width='2' height='2' fill='%23ff8f00'/><rect x='8' y='22' width='2' height='2' fill='%23ff8f00'/><rect x='12' y='16' width='2' height='2' fill='%23ff8f00'/><rect x='20' y='12' width='2' height='2' fill='%23ff8f00'/><rect x='16' y='16' width='2' height='2' fill='%23ff8f00'/><rect x='8' y='8' width='2' height='2' fill='%23ff8f00'/><rect x='12' y='2' width='2' height='2' fill='%23ff8f00'/><rect x='12' y='20' width='2' height='2' fill='%23ff8f00'/><rect x='10' y='24' width='2' height='2' fill='%23ff8f00'/><rect x='20' y='16' width='2' height='2' fill='%23ff8f00'/><rect x='22' y='18' width='2' height='2' fill='%23ff8f00'/><rect x='14' y='4' width='2' height='2' fill='%23ff8f00'/><rect x='16' y='20' width='2' height='2' fill='%23ff8f00'/><rect x='8' y='12' width='2' height='2' fill='%23ff8f00'/><rect x='12' y='6' width='2' height='2' fill='%23ff8f00'/><rect x='10' y='10' width='2' height='2' fill='%23ff8f00'/><rect x='12' y='24' width='2' height='2' fill='%23ff8f00'/><rect x='10' y='28' width='2' height='2' fill='%23ff8f00'/><rect x='20' y='20' width='2' height='2' fill='%23ff8f00'/><rect x='18' y='28' width='2' height='2' fill='%23ff8f00'/><rect x='22' y='22' width='2' height='2' fill='%23ff8f00'/><rect x='4' y='16' width='2' height='2' fill='%23ff8f00'/><rect x='16' y='24' width='2' height='2' fill='%23ff8f00'/><rect x='8' y='16' width='2' height='2' fill='%23ff8f00'/><rect x='12' y='10' width='2' height='2' fill='%23ff8f00'/><rect x='10' y='14' width='2' height='2' fill='%23ff8f00'/><rect x='12' y='28' width='2' height='2' fill='%23ff8f00'/><rect x='18' y='14' width='2' height='2' fill='%23ff8f00'/><rect x='6' y='18' width='2' height='2' fill='%23ff8f00'/><rect x='16' y='10' width='2' height='2' fill='%23ff8f00'/><rect x='14' y='18' width='2' height='2' fill='%23ff8f00'/><rect x='8' y='20' width='2' height='2' fill='%23ff8f00'/><rect x='12' y='14' width='2' height='2' fill='%23ff8f00'/><rect x='10' y='18' width='2' height='2' fill='%23ff8f00'/><rect x='18' y='18' width='2' height='2' fill='%23ff8f00'/><rect x='22' y='12' width='2' height='2' fill='%23ff8f00'/><rect x='6' y='22' width='2' height='2' fill='%23ff8f00'/><rect x='14' y='22' width='2' height='2' fill='%23ff8f00'/><rect x='8' y='6' width='2' height='2' fill='%23ff8f00'/><rect x='10' y='4' width='2' height='2' fill='%23ff8f00'/><rect x='8' y='24' width='2' height='2' fill='%23ff8f00'/><rect x='10' y='22' width='2' height='2' fill='%23ff8f00'/><rect x='18' y='22' width='2' height='2' fill='%23ff8f00'/><rect x='22' y='16' width='2' height='2' fill='%23ff8f00'/><rect x='2' y='14' width='2' height='2' fill='%23ff8f00'/><rect x='24' y='14' width='2' height='2' fill='%23ff8f00'/><rect x='14' y='8' width='2' height='2' fill='%23ff8f00'/><rect x='14' y='26' width='2' height='2' fill='%23ff8f00'/><rect x='8' y='10' width='2' height='2' fill='%23ff8f00'/><rect x='10' y='8' width='2' height='2' fill='%23ff8f00'/><rect x='10' y='26' width='2' height='2' fill='%23ff8f00'/><rect x='18' y='26' width='2' height='2' fill='%23ff8f00'/><rect x='22' y='20' width='2' height='2' fill='%23ff8f00'/><rect x='4' y='14' width='2' height='2' fill='%23ff8f00'/><rect x='24' y='18' width='2' height='2' fill='%23ff8f00'/><rect x='20' y='24' width='2' height='2' fill='%23ff8f00'/><rect x='14' y='12' width='2' height='2' fill='%23ff8f00'/><rect x='16' y='28' width='2' height='2' fill='%23ff8f00'/><rect x='10' y='12' width='2' height='2' fill='%23ff8f00'/><rect x='18' y='12' width='2' height='2' fill='%23ff8f00'/><rect x='22' y='24' width='2' height='2' fill='%23ff8f00'/><rect x='20' y='28' width='2' height='2' fill='%23ff8f00'/><rect x='6' y='16' width='2' height='2' fill='%23ff8f00'/><rect x='14' y='16' width='2' height='2' fill='%23ff8f00'/><rect x='16' y='14' width='2' height='2' fill='%23ff8f00'/><rect x='10' y='16' width='2' height='2' fill='%23ff8f00'/><rect x='12' y='18' width='2' height='2' fill='%23ff8f00'/><rect x='18' y='16' width='2' height='2' fill='%23ff8f00'/><rect x='20' y='14' width='2' height='2' fill='%23ff8f00'/><rect x='6' y='20' width='2' height='2' fill='%23ff8f00'/><rect x='14' y='20' width='2' height='2' fill='%23ff8f00'/><rect x='16' y='18' width='2' height='2' fill='%23ff8f00'/></svg>") 11 2}
 
 html{
   cursor:var(--cur),auto;
-  scrollbar-color:#f2c14e #0c1426
+  scrollbar-color:#ff8f00 #181616
 }
 
 a,button,summary,[role=button]{
@@ -1954,12 +1954,12 @@ a,button,summary,[role=button]{
 }
 
 ::selection{
-  background:#f2c14e;
-  color:#16213a
+  background:#ff8f00;
+  color:#2b2929
 }
 
 .selection\:bg-accent *::selection,.selection\:bg-accent *::-moz-selection{
-  color:#16213a
+  color:#2b2929
 }
 
 .px-font{
@@ -1987,14 +1987,14 @@ a,button,summary,[role=button]{
   --px:4px;
   border-radius:0;
   clip-path:polygon(0 var(--px),var(--px) var(--px),var(--px) 0,calc(100% - var(--px)) 0,calc(100% - var(--px)) var(--px),100% var(--px),100% calc(100% - var(--px)),calc(100% - var(--px)) calc(100% - var(--px)),calc(100% - var(--px)) 100%,var(--px) 100%,var(--px) calc(100% - var(--px)),0 calc(100% - var(--px)));
-  box-shadow:inset 0 0 0 2px rgba(242,193,78,.75);
+  box-shadow:inset 0 0 0 2px rgba(255,143,0,.75);
   display:flex;
   align-items:center;
   justify-content:center
 }
 
 .carousel-controls button:hover{
-  color:#16213a
+  color:#2b2929
 }
 
 .px-ico{
@@ -2025,20 +2025,20 @@ a,button,summary,[role=button]{
 
 .border-white\/10{
   border-color:transparent;
-  -o-border-image:repeating-linear-gradient(90deg,rgba(246,239,217,.28) 0 6px,transparent 6px 12px) 1;
-     border-image:repeating-linear-gradient(90deg,rgba(246,239,217,.28) 0 6px,transparent 6px 12px) 1
+  -o-border-image:repeating-linear-gradient(90deg,rgba(244,240,236,.28) 0 6px,transparent 6px 12px) 1;
+     border-image:repeating-linear-gradient(90deg,rgba(244,240,236,.28) 0 6px,transparent 6px 12px) 1
 }
 
 .px-divider{
   height:12px;
-  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='12' shape-rendering='crispEdges'%3E%3Crect x='0' y='4' width='4' height='4' fill='%23f6efd9' fill-opacity='.22'/%3E%3Crect x='8' y='4' width='4' height='4' fill='%23f6efd9' fill-opacity='.22'/%3E%3Crect x='16' y='4' width='4' height='4' fill='%23f6efd9' fill-opacity='.22'/%3E%3Crect x='32' y='4' width='4' height='4' fill='%23f6efd9' fill-opacity='.22'/%3E%3Crect x='40' y='4' width='4' height='4' fill='%23f6efd9' fill-opacity='.22'/%3E%3Crect x='48' y='4' width='4' height='4' fill='%23f6efd9' fill-opacity='.22'/%3E%3Crect x='24' y='4' width='4' height='4' fill='%23f2c14e'/%3E%3Crect x='20' y='4' width='4' height='4' fill='%23f2c14e'/%3E%3Crect x='28' y='4' width='4' height='4' fill='%23f2c14e'/%3E%3Crect x='24' y='0' width='4' height='4' fill='%23f2c14e'/%3E%3Crect x='24' y='8' width='4' height='4' fill='%23f2c14e'/%3E%3Crect x='56' y='4' width='4' height='4' fill='%23f2c14e'/%3E%3C/svg%3E") center/64px 12px repeat-x;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='12' shape-rendering='crispEdges'%3E%3Crect x='0' y='4' width='4' height='4' fill='%23f4f0ec' fill-opacity='.22'/%3E%3Crect x='8' y='4' width='4' height='4' fill='%23f4f0ec' fill-opacity='.22'/%3E%3Crect x='16' y='4' width='4' height='4' fill='%23f4f0ec' fill-opacity='.22'/%3E%3Crect x='32' y='4' width='4' height='4' fill='%23f4f0ec' fill-opacity='.22'/%3E%3Crect x='40' y='4' width='4' height='4' fill='%23f4f0ec' fill-opacity='.22'/%3E%3Crect x='48' y='4' width='4' height='4' fill='%23f4f0ec' fill-opacity='.22'/%3E%3Crect x='24' y='4' width='4' height='4' fill='%23ff8f00'/%3E%3Crect x='20' y='4' width='4' height='4' fill='%23ff8f00'/%3E%3Crect x='28' y='4' width='4' height='4' fill='%23ff8f00'/%3E%3Crect x='24' y='0' width='4' height='4' fill='%23ff8f00'/%3E%3Crect x='24' y='8' width='4' height='4' fill='%23ff8f00'/%3E%3Crect x='56' y='4' width='4' height='4' fill='%23ff8f00'/%3E%3C/svg%3E") center/64px 12px repeat-x;
   opacity:.9
 }
 
 /* Hard, un-blurred shadow that follows the stepped shape */
 
 .px-shadow{
-  filter:drop-shadow(4px 4px 0 rgba(8,13,26,.7))
+  filter:drop-shadow(4px 4px 0 rgba(15,14,14,.7))
 }
 
 /* Stepped motion */
@@ -2064,7 +2064,7 @@ a,button,summary,[role=button]{
   width:6px;
   height:6px;
   margin-right:10px;
-  background:#f2c14e
+  background:#ff8f00
 }
 
 .px-tag{
@@ -2073,9 +2073,9 @@ a,button,summary,[role=button]{
   gap:10px;
   padding:8px 14px;
   margin-bottom:28px;
-  color:#f2c14e;
-  background:rgba(12,20,38,.6);
-  box-shadow:inset 0 0 0 2px rgba(242,193,78,.55);
+  color:#ff8f00;
+  background:rgba(24,22,22,.6);
+  box-shadow:inset 0 0 0 2px rgba(255,143,0,.55);
   --px:4px;
   clip-path:polygon(0 var(--px),var(--px) var(--px),var(--px) 0,calc(100% - var(--px)) 0,calc(100% - var(--px)) var(--px),100% var(--px),100% calc(100% - var(--px)),calc(100% - var(--px)) calc(100% - var(--px)),calc(100% - var(--px)) 100%,var(--px) 100%,var(--px) calc(100% - var(--px)),0 calc(100% - var(--px)))
 }
@@ -2083,7 +2083,7 @@ a,button,summary,[role=button]{
 .px-caret{
   width:6px;
   height:12px;
-  background:#f2c14e;
+  background:#ff8f00;
   animation:blink 1.1s steps(1,end) infinite
 }
 
@@ -2115,7 +2115,7 @@ a,button,summary,[role=button]{
 }
 
 .px-star{
-  --c:#f2c14e;
+  --c:#ff8f00;
   position:absolute;
   width:4px;
   height:4px;
@@ -2129,7 +2129,7 @@ a,button,summary,[role=button]{
 }
 
 .px-star.cream{
-  --c:#f6efd9
+  --c:#f4f0ec
 }
 
 @keyframes twinkle{
@@ -2155,7 +2155,7 @@ a,button,summary,[role=button]{
 }
 
 .outline-text .px-dot{
-  background:rgba(242,193,78,.45)
+  background:rgba(255,143,0,.45)
 }
 
 @media(prefers-reduced-motion:reduce){
@@ -2167,3 +2167,27 @@ a,button,summary,[role=button]{
     transition:none
   }
 }
+
+/* Noise on every surface: buttons, chips, nav, tags, controls, project images */
+
+.bg-accent,.bg-white,.bg-dark\/95,.px-tag,.carousel-controls button,.faq-item,.site-footer{
+  background-image:var(--grain);
+  background-size:220px;
+  background-blend-mode:overlay
+}
+
+.slide{
+  position:relative
+}
+
+.slide::after{
+  content:"";
+  position:absolute;
+  inset:0;
+  background:var(--grain) 0 0/220px;
+  mix-blend-mode:overlay;
+  opacity:.45;
+  pointer-events:none;
+  border-radius:inherit
+}
+
