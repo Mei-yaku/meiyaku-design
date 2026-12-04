@@ -2208,3 +2208,43 @@ a,button,summary,[role=button]{
   padding-bottom:0;
   border-left:4px solid #ff8f00
 }
+
+/* Phones: compact footer so it fits one screen and the curtain pin keeps working */
+
+@media(max-width:767px){
+  .footer-grid{
+    padding-block:1.25rem;
+    gap:1.25rem 1.5rem
+  }
+
+  .footer-grid h2{
+    margin-bottom:.5rem
+  }
+
+  .foot-desc{
+    margin-bottom:1rem
+  }
+
+  .foot-bar{
+    padding-block:.75rem;
+    gap:.25rem;
+    font-size:10px;
+    letter-spacing:.03em
+  }
+
+  .foot-word{
+    padding-top:.5rem
+  }
+}
+
+@media(max-width:767px) and (max-height:760px){
+  .foot-word{
+    display:none
+  }
+}
+
+@media(max-width:767px) and (max-height:680px){
+  .foot-desc{
+    display:none
+  }
+}
