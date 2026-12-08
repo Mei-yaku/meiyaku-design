@@ -2249,17 +2249,18 @@ a,button,summary,[role=button]{
   }
 }
 
-/* Live-site link: same chip as the tags, inverts on hover */
+/* Live-site link: same chip shape as the tags, but solid orange so it stands out */
 
 .px-link{
+  background-color:#ff8f00;
+  color:#2b2929;
   transition:background-color 180ms steps(3,end),color 180ms steps(3,end)
 }
 
-.px-link:hover,.px-link:focus-visible{
-  background:#ff8f00;
+.px-link .text-accent{
   color:#2b2929
 }
 
-.px-link:hover .text-accent,.px-link:focus-visible .text-accent{
-  color:#2b2929
+.px-link:hover,.px-link:focus-visible{
+  background-color:#f4f0ec
 }
